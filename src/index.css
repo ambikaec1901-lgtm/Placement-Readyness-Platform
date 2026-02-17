@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    /* antialiased text-gray-900 */
+    @apply antialiased text-gray-900;
+  }
+}

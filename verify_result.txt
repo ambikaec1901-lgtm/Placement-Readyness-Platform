@@ -1,0 +1,21 @@
+Analysis Result Keys: ["id","createdAt","updatedAt","company","role","jdText","extractedSkills","baseScore","finalScore","skillConfidenceMap","companyIntel","roundMapping","checklist","plan7Days","questions"]
+Extracted Skills: {
+  "coreCS": [],
+  "languages": [],
+  "web": [],
+  "data": [],
+  "cloud": [],
+  "testing": [],
+  "other": [
+    "Communication",
+    "Problem solving",
+    "Basic coding",
+    "Projects"
+  ]
+}
+Plan7Days Exists: true
+Checklist is Array: true
+RoundMapping is Array: true
+Final Score: 60
+Company Intel: {"name":"TestCorp","type":"Startup","size":"Startup / Mid-Size (<2000)","industry":"Technology Services","focus":"Practical Problem Solving + Stack Depth"}
+SUCCESS: camelCase keys present
